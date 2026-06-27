@@ -34,11 +34,80 @@ Columns include `Customer_ID`, `Request_Type`, `Channel`, `Team`, `Date`, `Handl
 - `Report/`: long-form management report
 - `outputs/`: generated KPI tables and charts
 
+## Dashboard Visuals
+
+### Executive Dashboard
+
+![Executive Dashboard](outputs/dashboard_executive.png)
+
+### Operations Dashboard
+
+![Operations Dashboard](outputs/dashboard_operations.png)
+
+### Risk Dashboard
+
+![Risk Dashboard](outputs/dashboard_risk.png)
+
+### Customer Dashboard
+
+![Customer Dashboard](outputs/dashboard_customer.png)
+
+## Analysis Output Visuals
+
+### Average Handling Time by Team
+
+![Average Handling Time by Team](outputs/avg_handling_by_team.png)
+
+### Monthly Workload and SLA
+
+![Monthly Workload and SLA](outputs/monthly_workload_sla.png)
+
+### High-Risk Cases
+
+![High-Risk Cases](outputs/high_risk_cases.png)
+
+## Output Inventory
+
+### Data Outputs
+
+- `Data/banking_operations_20000.csv`: main 20,000-row operations dataset
+- `Data/banking_operations_20000.xlsx`: Excel version for spreadsheet analysis
+- `Data/banking_operations.db`: SQLite database for SQL analysis
+
+### Summary Tables
+
+- `outputs/metrics_summary.csv`
+- `outputs/team_performance.csv`
+- `outputs/request_type_performance.csv`
+- `outputs/monthly_trends.csv`
+- `outputs/channel_product_usage.csv`
+- `outputs/risk_dashboard.csv`
+
+### Visual Outputs
+
+- `outputs/dashboard_executive.png`
+- `outputs/dashboard_operations.png`
+- `outputs/dashboard_risk.png`
+- `outputs/dashboard_customer.png`
+- `outputs/avg_handling_by_team.png`
+- `outputs/monthly_workload_sla.png`
+- `outputs/high_risk_cases.png`
+
+### Business Deliverables
+
+- `Report/25_page_management_report.docx`
+- `Report/25_page_management_report.md`
+- `Presentation/banking_operations_management_presentation.pptx`
+- `PowerBI/PowerBI_measures.md`
+- `PowerBI/dashboard_blueprint.md`
+- `Dashboard/streamlit_app.py`
+
 ## Run
 
 ```bash
 python3 create_portfolio_project.py
 python3 Python/01_operations_analysis.py
+python3 Python/02_dashboard_visuals.py
 streamlit run Dashboard/streamlit_app.py
 ```
 
