@@ -1,0 +1,14 @@
+Risk_Level,Compliance_Breach_Type,Requests,Avg_Resolution_Hours,Verification_Fail_Percent
+High,Backlog delay,103,149.04,0.0
+High,KYC / AML risk,558,72.71,100.0
+High,None,705,48.16,0.0
+High,SLA breach,295,145.54,0.0
+High,Verification delay,125,138.63,0.0
+Low,Backlog delay,456,39.89,0.0
+Low,None,13117,18.03,0.0
+Low,SLA breach,1141,42.32,0.0
+Low,Verification delay,452,44.56,0.0
+Medium,Backlog delay,233,88.59,9.87
+Medium,None,2054,28.09,61.25
+Medium,SLA breach,543,84.55,12.34
+Medium,Verification delay,218,88.67,9.63

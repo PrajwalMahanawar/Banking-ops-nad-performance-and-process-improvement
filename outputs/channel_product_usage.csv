@@ -1,0 +1,25 @@
+Channel,Product,Requests,SLA_Percent,CSAT
+Branch Support,Credit Card,139,84.89,4.07
+Branch Support,Fraud Query,13,38.46,3.08
+Branch Support,Loan,148,81.08,4.43
+Branch Support,Mortgage,143,64.34,3.44
+Branch Support,Online Banking,119,79.83,4.29
+Branch Support,Savings,165,77.58,4.08
+Internet Banking,Credit Card,1544,80.44,4.26
+Internet Banking,Fraud Query,194,61.34,3.19
+Internet Banking,Loan,916,85.7,4.54
+Internet Banking,Mortgage,712,66.29,3.64
+Internet Banking,Online Banking,3007,82.57,4.48
+Internet Banking,Savings,706,83.29,4.43
+Mobile App,Credit Card,599,82.47,4.32
+Mobile App,Fraud Query,65,66.15,3.18
+Mobile App,Loan,355,83.1,4.48
+Mobile App,Mortgage,161,68.32,3.83
+Mobile App,Online Banking,1402,83.88,4.49
+Mobile App,Savings,268,83.21,4.43
+Phone Banking,Credit Card,2793,83.1,4.26
+Phone Banking,Fraud Query,211,64.45,3.17
+Phone Banking,Loan,1587,86.39,4.54
+Phone Banking,Mortgage,1048,69.18,3.67
+Phone Banking,Online Banking,2194,83.09,4.42
+Phone Banking,Savings,1511,82.53,4.42

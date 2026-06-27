@@ -1,0 +1,2 @@
+total_requests,avg_handling_minutes,avg_resolution_hours,sla_percent,escalation_percent,complaint_percent,verification_success_percent,avg_customer_satisfaction,high_risk_percent,top_request_type,highest_aht_team,highest_sla_breach_request
+20000,18.92,30.84,81.05,12.72,6.28,84.71,4.3,8.93,Online Banking Access,Fraud Operations,Mortgage Document Verification

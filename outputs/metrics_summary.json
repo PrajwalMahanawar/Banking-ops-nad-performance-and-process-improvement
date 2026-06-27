@@ -1,0 +1,14 @@
+{
+  "total_requests": 20000,
+  "avg_handling_minutes": 18.92,
+  "avg_resolution_hours": 30.84,
+  "sla_percent": 81.05,
+  "escalation_percent": 12.72,
+  "complaint_percent": 6.28,
+  "verification_success_percent": 84.71,
+  "avg_customer_satisfaction": 4.3,
+  "high_risk_percent": 8.93,
+  "top_request_type": "Online Banking Access",
+  "highest_aht_team": "Fraud Operations",
+  "highest_sla_breach_request": "Mortgage Document Verification"
+}

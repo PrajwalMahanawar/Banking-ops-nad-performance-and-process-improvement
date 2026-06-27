@@ -1,0 +1,15 @@
+Request_Type,Requests,Avg_Handling_Min,Avg_Resolution_Hours,SLA_Percent,Verification_Fail_Percent,Complaint_Percent
+Online Banking Access,2375,9.29,4.24,84.17,6.78,5.73
+Password Reset,2320,6.83,2.1,85.86,6.81,4.91
+Balance / Statement Query,2169,8.49,4.16,85.66,7.33,4.52
+Payment Failure,1884,16.99,12.38,85.83,6.74,6.58
+Account Update,1690,17.36,29.24,80.47,17.22,5.98
+Mortgage Document Verification,1559,35.71,84.7,63.44,16.36,10.84
+Fraud Investigation,1494,45.05,100.68,64.32,17.6,10.84
+Card Dispute,1422,21.52,37.74,84.74,6.26,4.15
+Loan Status Update,1190,16.6,35.82,86.3,6.55,4.87
+Direct Debit Amendment,1014,13.59,24.73,84.81,7.69,5.92
+Chargeback Request,972,26.07,62.27,84.16,6.69,4.84
+Credit Limit Change,674,19.53,28.98,80.42,6.23,5.93
+Vulnerable Customer Support,636,34.89,15.76,78.3,19.5,7.55
+Savings Account Closure,601,21.4,43.61,80.7,6.16,6.66
